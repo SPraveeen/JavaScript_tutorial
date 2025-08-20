@@ -1,0 +1,54 @@
+<!-- <p id="one">
+    hello
+</p>
+
+<script>
+    var para=document.getElementById('one')
+    console.log(para.textContent)
+    para.textContent='Bye'
+</script> -->
+
+<!-- exercise 1 -->
+<!-- <h1 id="title">
+    Hello world
+</h1>
+<script>
+    var change=document.getElementById('title')
+    console.log(change.textContent)
+    change.textContent='Bye World'
+</script> -->
+
+<!-- event while button click function want to change -->
+
+<!-- <h1 id="change">Hello Bhai</h1>
+<button onclick="change()">Submit</button>
+
+<script>
+    var a=document.getElementById("change")
+    console.log(a.textContent)
+
+    function change(){
+        a.textContent="Bye Bhai"
+    }
+</script> -->
+
+<!-- exercise 1 -->
+<input id="num1">num1
+<input id="num2">num2
+<button onclick="total()">Answer</button>
+<p id="result">Result</p>
+
+<script>
+    var box1=document.getElementById('num1')
+    var box2=document.getElementById('num2')
+
+    var result=document.getElementById('result')
+
+    function total(){
+        var box1val=Number(box1.value)
+        var box2val=Number(box2.value)
+
+        var total=box1val+box2val
+        result.textContent=total
+    }
+</script>
